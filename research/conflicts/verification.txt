@@ -1,0 +1,35 @@
+Z3 5.5.0. SAT means these selected conditions admit a solution.
+PASS unsat  Four new homes on one corner lot
+PASS sat    Four new homes on one corner lot without (i)
+PASS sat    Four new homes on one corner lot without (ii)
+PASS unsat  Only the four-unit corner combination is impossible for these clauses
+PASS sat    Express exemption for corners from (i)
+Direct enumeration of four location flags: 16 patterns, 0 pass both.
+PASS unsat  100 homes, majority rental, two owner-only floors
+PASS sat    100 homes, majority rental, two owner-only floors without all affordable must be rentals
+PASS sat    100 homes, majority rental, two owner-only floors without proportional floors
+PASS sat    Exchange two rental and two ownership locations
+PASS unsat  40 apartments, three exact margins
+PASS sat    40 apartments, three exact margins without floor
+PASS sat    40 apartments, three exact margins without bedroom
+PASS sat    40 apartments, three exact margins without bathroom
+Direct enumeration: all 780 unordered apartment pairs fail at least one exact split.
+PASS unsat  Group housing on an empty site under cumulative reading
+PASS sat    Group housing on an empty site under cumulative reading without dwelling increase
+PASS sat    Group housing on an empty site under cumulative reading without no mixing
+Checked the divisibility test on 124,474 two-floor splits, 25–500 homes.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'SFStudy.noFourOnCorner' depends on axioms: [propext, Quot.sound]
+'SFStudy.onlyOverlap' depends on axioms: [propext, Quot.sound]
+'SFStudy.amendmentWitness' depends on axioms: [propext]
+'SFStudy.amendmentPreservesInterior' depends on axioms: [propext]
+'SFStudy.floorCriterion' depends on axioms: [propext, Quot.sound]
+'SFStudy.ownersOnlyFails' depends on axioms: [propext, Quot.sound]
+'SFStudy.atLeastTwo' depends on axioms: [propext, Quot.sound]
+'SFStudy.twoSuffice' depends on axioms: [propext, Quot.sound]
+'SFStudy.oneForSmall' depends on axioms: [propext, Quot.sound]
+'SFStudy.oneCannotSpan' depends on axioms: [propext, Quot.sound]
+'SFStudy.parityFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SFStudy.groupLiteral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SFStudy.groupAlternative' depends on axioms: [propext]
+13 Lean theorems and 16 Z3 checks passed.

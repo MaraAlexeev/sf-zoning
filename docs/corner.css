@@ -1,0 +1,28 @@
+.puzzle{display:grid;grid-template-columns:1.06fr 1fr;gap:6%;align-items:center;border-top:1px solid var(--ink);padding:30px 0}
+.plan{background:#153739;color:#fff;padding:clamp(16px,2.4vw,28px)}
+.plan figcaption{font-size:21px;margin:0 0 18px}
+.plan svg{display:block;width:100%;max-height:294px;font:600 18px Arial,sans-serif}
+.street{fill:#d7e4e2;font-size:15px;letter-spacing:1.2px}
+.numbers{fill:#102c30;font:700 26px Arial,sans-serif}
+#fourth{transition:transform .28s ease-in-out}
+#fourth.outside{transform:translateY(111px)}
+.placement:not([hidden]){display:flex;gap:8px;margin-top:17px}
+.placement button{flex:1;border-color:#aed1c9;color:white;background:transparent;padding:10px 6px;font-size:15px;line-height:1.3;min-height:46px}
+.placement button[aria-pressed=true]{background:#ffbc90;border-color:#ffbc90;color:#162f32}
+.placement button:focus-visible{outline-color:#fff}
+.rule{padding:4px 0 18px}
+.rule+.rule{border-top:1px solid var(--line);padding-top:20px}
+.rule h2{font-size:clamp(27px,2.6vw,35px);margin:0 0 9px}
+.rule p{margin-bottom:6px}
+.pass,.fail{font-size:16px;font-weight:700}
+.pass{color:var(--teal)}
+.fail{color:var(--rust)}
+.rules .refs{margin-top:0}
+.meaning,.context,.others{padding:30px 0;border-top:1px solid var(--line)}
+.meaning p,.context p,.others p,.others li{max-width:76ch}
+.others ul{padding-left:1.2em}
+.others li{margin-bottom:12px}
+@media(max-width:780px){.puzzle{grid-template-columns:1fr;gap:25px;padding:22px 0}.intro{padding-top:28px}.plan svg{max-height:275px}}
+@media(prefers-reduced-motion:reduce){#fourth{transition:none}}
+@media print{.placement:not([hidden]){display:none}.plan{print-color-adjust:exact}.puzzle,.meaning,.context,.others{break-inside:avoid}}
+#status{margin:12px 0 0;color:#ffcfab;min-height:3.1em;font-weight:600}

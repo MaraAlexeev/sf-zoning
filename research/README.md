@@ -1,6 +1,6 @@
 # Six cases and a block worth measuring
 
-[Short illustrated summary](https://maraalexeev.github.io/sf-zoning/) · [Case data](Cases.csv) · [Proofs](../Zoning.lean)
+[Illustrated permit study](https://maraalexeev.github.io/sf-zoning/permits.html) · [Case data](Cases.csv) · [Proofs](../Zoning.lean)
 
 A variance is permission to depart from a rule under stated conditions. Four projects below received conditional variances. One denial survived appeal and one applicant withdrew the request. We checked Planning records and matched building permits by parcel, work description and project references where available. An issued permit alone does not establish completion.
 
