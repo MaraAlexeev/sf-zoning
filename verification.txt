@@ -1,0 +1,77 @@
+Z3 5.5.0  |  sat = witness, unsat = impossible under stated constraints
+PASS  unsat  Can the ordinary two-neighbor minimum equal 12 ft?
+PASS  unsat  Colon scenario with 8/11 qualifying gives 10 ft
+PASS  unsat  Colon scenario with 9/11 qualifying gives 15 ft
+PASS  sat    Find a table-only passing wall  wall=10 qualifying=16 total=20
+PASS  unsat  Counterexample to exact five-foot difference iff trigger
+PASS  unsat  Any wall passing the section but failing the table?
+PASS  unsat  Any decision switch outside the predicted interval or missing within it?
+PASS  sat    A 15 ft wall clears both thresholds
+PASS  unsat  Reject alternatives to 10 ft for 15/20 with neighbors 15,15
+PASS  unsat  Reject alternatives to 15 ft for 16/20 with neighbors 15,15
+PASS  unsat  Reject alternatives to 10 ft for 16/20 with neighbors 14.99,15
+PASS  unsat  Reject alternatives to 10 ft for 16/20 with neighbors 15,14.99
+PASS  unsat  Reject alternatives to 7 ft for 16/20 with neighbors 7,18
+PASS  unsat  Positive room at or below front + 15?
+PASS  unsat  Counterexample to constructed positive depth above boundary
+PASS  sat    100 ft lot with front 10 attains 60
+PASS  unsat  Any depth larger than 60?
+PASS  sat    100 ft lot with front 15 attains 55
+PASS  unsat  Any depth larger than 55?
+PASS  sat    40 by 30, table-only five-foot strip
+PASS  unsat  40 by 30, all three conditions
+PASS  sat    Drop positive building  wall=15 building=0
+PASS  sat    Drop front at least 15  wall=0 building=1/2
+PASS  sat    Drop rear at least 15  wall=15 building=1/2
+PASS  unsat  Strict scope gap differs from [20,33) among size-passing lots?
+PASS  sat    30 by 60 new lot outside strict scope but in numeric schedule
+PASS  unsat  Reject alternative aggregate side yard at width 27.99
+PASS  unsat  Reject alternative aggregate side yard at width 28
+PASS  unsat  Reject alternative aggregate side yard at width 30
+PASS  unsat  Reject alternative aggregate side yard at width 31
+PASS  unsat  Reject alternative aggregate side yard at width 33
+PASS  unsat  Reject alternative aggregate side yard at width 40
+PASS  unsat  Reject alternative aggregate side yard at width 50
+PASS  unsat  28 ft, exactly the minimum split into two positive yards?
+PASS  sat    28 ft plus one inch, exact split works  left=1/12 right=3
+PASS  sat    28 ft, a larger total can fit two positive yards
+PASS  unsat  One-inch step at 40 loses exactly 23 inches
+PASS  unsat  One-inch step at 50 loses exactly 23 inches
+AREA  RH-1(D) / RH-1  §135 minus summary = -1.00 sq ft per unit before rounding
+PASS  sat    RH-1(D) / RH-1 disagreement for two units, area only
+AREA  RH-2  §135 minus summary = +0.25 sq ft per unit before rounding
+PASS  sat    RH-2 disagreement for two units, area only
+AREA  RH-3 / RM-1 / RTO-M  §135 minus summary = +0.00 sq ft per unit before rounding
+PASS  unsat  RH-3 / RM-1 / RTO-M disagreement for two units, area only
+AREA  RM-2 / RTO-1  §135 minus summary = +0.40 sq ft per unit before rounding
+PASS  sat    RM-2 / RTO-1 disagreement for two units, area only
+AREA  RM-3 / RTO-C  §135 minus summary = -0.20 sq ft per unit before rounding
+PASS  sat    RM-3 / RTO-C disagreement for two units, area only
+AREA  RM-4  §135 minus summary = -0.12 sq ft per unit before rounding
+PASS  sat    RM-4 disagreement for two units, area only
+PASS  sat    RH-2 shared level garden 20 by 16.6, table passes and exact ratio fails
+PASS  sat    Overlap allows 125 impervious  plants=50 other_permeable=75 impervious=125
+PASS  unsat  More than 125 impervious?
+PASS  unsat  Turf pavers alone with no qualifying plants?
+48 Z3 checks passed.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'SF.exactDifference' depends on axioms: [propext, Quot.sound]
+'SF.discrepancyIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.decisionFlips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.fitsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.noRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.roomCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.shallowLot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.boundaryExamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.uncoveredBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.narrowExample' depends on axioms: [propext]
+'SF.splitBoundary' depends on axioms: [propext, Quot.sound]
+'SF.widthSteps' does not depend on any axioms
+'SF.commonGap' depends on axioms: [propext, Quot.sound]
+'SF.gardenExample' does not depend on any axioms
+'SF.overlapExample' does not depend on any axioms
+'SF.franciscoMinimum' depends on axioms: [propext, Quot.sound]
+'SF.alternativeDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SF.colonBlock' depends on axioms: [propext, Quot.sound]
+'SF.widthComparisons' does not depend on any axioms
+19 Lean theorems checked. No unfinished proofs or additional axioms.

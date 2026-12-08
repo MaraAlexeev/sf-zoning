@@ -1,0 +1,13 @@
+det0 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+zoning_code%3D%27RH-1%28D%29%27&%24order=blklot&%24limit=2500&%24offset=0
+det2500 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+zoning_code%3D%27RH-1%28D%29%27&%24order=blklot&%24limit=2500&%24offset=2500
+det5000 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+zoning_code%3D%27RH-1%28D%29%27&%24order=blklot&%24limit=2500&%24offset=5000
+det7500 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+zoning_code%3D%27RH-1%28D%29%27&%24order=blklot&%24limit=2500&%24offset=7500
+det10000 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+zoning_code%3D%27RH-1%28D%29%27&%24order=blklot&%24limit=2500&%24offset=10000
+det12500 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+zoning_code%3D%27RH-1%28D%29%27&%24order=blklot&%24limit=2500&%24offset=12500
+changesgroup https://data.sf.gov/resource/nqyt-nfmd.json?%24select=blklot%2Cmax%28recordeddate%29+as+latest&%24where=recordeddate%3E%3D%272024-01-14%27&%24group=blklot&%24limit=50000
+block0048 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+block_num%3D%270048%27&%24limit=2000
+block3109 https://data.sf.gov/resource/acdm-wktn.json?%24where=active%3Dtrue+and+block_num%3D%273109%27&%24limit=2000
+foot3109 https://data.sf.gov/resource/ynuv-fyni.json?%24select=mblr%2Cshape%2Csf16_bldgid%2Cdata_as_of&%24where=within_box%28shape%2C37.731263579%2C-122.457584163%2C37.729613528%2C-122.45567504799999%29&%24limit=2000
+setbacks0 https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/13/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&orderByFields=objectid&resultOffset=0&resultRecordCount=2000
+setbacks2000 https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/13/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&orderByFields=objectid&resultOffset=2000&resultRecordCount=2000
+setbacks4000 https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/13/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&orderByFields=objectid&resultOffset=4000&resultRecordCount=2000

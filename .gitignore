@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.venv/
+.lake/
+*.olean
+research/Narrow-lots.csv
+Narrow-lots.csv
+Colon.csv
+!research/Colon.csv

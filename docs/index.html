@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="We checked San Francisco zoning rules against six real cases. One decision requires 12 feet where the ordinary formula cannot produce 12.">
+<title>Where did 12 feet come from? · San Francisco zoning</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+</head>
+<body>
+<header><div class="wrap bar"><span><img src="mark.svg" width="32" height="32" alt=""> SF Zoning Study</span><a href="https://github.com/MaraAlexeev/sf-zoning">GitHub ↗</a></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="eyebrow">Independent research &nbsp; / &nbsp; San Francisco</p>
+<h1>Where did <em>12 feet</em> come from?</h1>
+<p class="lead">We checked San Francisco’s zoning rules against six real cases. In one, the city required a distance that the ordinary rule cannot produce.</p>
+</div>
+<section class="feature" aria-labelledby="francisco">
+<div class="story">
+<p class="eyebrow">01 &nbsp; / &nbsp; An unexplained requirement</p>
+<h2 id="francisco">875 Francisco Street</h2>
+<p>A setback is the space a building must leave between its wall and the property line.</p>
+<p>In April 2025, a planner cited a <b>10-foot</b> cap and asked about a landscaping calculation that used the applicant’s <b>12-foot</b> figure. In November, the city granted an exception for two basement levels and called <b>12 feet</b> the legal requirement.</p>
+<p>We couldn’t find the calculation that explains the change. One neighboring lot appears to face a different street, which could change the calculation.</p>
+<p class="refs"><a href="https://citypln-m-extnl.sfgov.org/External/link.ashx?Action=Download&amp;ObjectVersion=-1&amp;vault=%7BA4A7DACD-B0DC-4322-BD29-F6F07103C6E0%7D&amp;objectGUID=%7B99FBF6BB-2D9C-43F4-9B1A-1777C95B26EB%7D&amp;fileGUID=%7B90FE2CF4-6643-4A96-9858-AB719CAAFA86%7D&amp;showopendialog=1">April review, p. 4</a> <a href="https://citypln-m-extnl.sfgov.org/External/link.ashx?Action=Download&amp;ObjectVersion=-1&amp;vault=%7BA4A7DACD-B0DC-4322-BD29-F6F07103C6E0%7D&amp;objectGUID=%7B52DCC645-8C97-493C-91F5-A7438839AE1C%7D&amp;fileGUID=%7B4DEC6A2A-D8E4-41E1-96C8-A49FB81CC226%7D&amp;showopendialog=1">November decision, p. 1</a></p>
+</div>
+<figure class="chart">
+<figcaption>What can the ordinary rule require?</figcaption>
+<svg viewBox="0 0 360 170" role="img" aria-labelledby="title desc">
+<title id="title">Twelve feet falls in the gap</title>
+<desc id="desc">The ordinary two-neighbor formula can require any distance up to ten feet or exactly fifteen feet. The city's twelve-foot requirement is between them.</desc>
+<path d="M22 94H337" stroke="#9aa7ac" stroke-width="1.5"/>
+<path d="M22 94H232" stroke="#81dec5" stroke-width="13"/>
+<path d="M22 106v7m21-7v4m21-4v4m21-4v4m21-4v4m21-4v7m21-7v4m21-4v4m21-4v4m21-4v4m21-4v7m21-7v4m21-4v4m21-4v4m21-4v4m21-4v7" stroke="#c8d3d8"/>
+<circle cx="337" cy="94" r="7" fill="#81dec5"/>
+<path d="M274 54V84" stroke="#ff996e" stroke-width="2"/>
+<path d="M274 83l10 11-10 11-10-11Z" fill="#ff996e"/>
+<g text-anchor="middle" fill="#ffad8a"><text x="274" y="22" font-size="15">City decision</text><text x="274" y="45" font-size="22" font-weight="700">12 ft</text></g>
+<g text-anchor="middle" fill="#fff" font-size="16"><text x="22" y="136">0</text><text x="127" y="136">5</text><text x="232" y="136">10</text><text x="337" y="136">15</text></g>
+<text x="180" y="164" text-anchor="middle" fill="#c8d3d8" font-size="13">Required minimum in feet</text>
+</svg>
+<p><span class="swatch"></span>Possible results under the two-neighbor rule</p>
+<p>Usually the neighboring wall closest to the street sets the minimum, up to 10 feet. When the block and both neighbors qualify for the exception, the minimum jumps to 15.</p>
+<p class="refs"><a href="https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-62918">Planning Code §132</a> <a href="https://github.com/MaraAlexeev/sf-zoning/blob/main/Zoning.lean">Lean proof</a></p>
+</figure>
+</section>
+<section class="row" aria-labelledby="broadway">
+<div><p class="eyebrow">02 &nbsp; / &nbsp; Two documents disagree</p><h2 id="broadway">2825 Broadway</h2>
+<p>How far would an elevator extend into the required side yard? The hearing notice and the signed approval give answers almost a foot apart. The documents don’t explain whether the plans changed or someone corrected the measurement.</p>
+<p class="refs"><a href="https://sfplanning.org/sites/default/files/agendas/2021-06/20210623_za_cal.pdf#page=5">Hearing notice, p. 5</a> <a href="https://citypln-m-extnl.sfgov.org/External/link.ashx?Action=Download&amp;ObjectVersion=-1&amp;vault=%7BA4A7DACD-B0DC-4322-BD29-F6F07103C6E0%7D&amp;objectGUID=%7B2FA5A890-9D93-4830-A608-5AB1D272E8B0%7D&amp;fileGUID=%7B24BC3FE9-FB35-4520-994F-6CE0876EAFF0%7D&amp;showopendialog=1">Signed decision, p. 1</a></p></div>
+<figure class="bars"><figcaption>Distance into the side yard</figcaption>
+<div>June 2021 notice <b>3 ft 4½ in</b></div><span class="first"></span>
+<div>August 2021 approval <b>4 ft 4 in</b></div><span class="second"></span>
+<p>The difference is <b>11½ inches</b>.</p></figure>
+</section>
+<section class="row" aria-labelledby="colon">
+<div><p class="eyebrow">03 &nbsp; / &nbsp; One house changes the answer</p><h2 id="colon">Colon Avenue</h2>
+<p>The district table lists a 10-foot cap. The detailed rule takes priority and includes a 15-foot exception. Seven homes on this block could qualify, based on older building maps.</p>
+<p>Suppose both next-door houses sit at least 15 feet back. If more than 75% of this side of the block also meets that mark, the minimum rises by five feet.</p>
+<p class="refs"><a href="https://sfplanninggis.org/BlockBooks/AssessorBlock3109.pdf">Block map</a> <a href="https://github.com/MaraAlexeev/sf-zoning/tree/main/research#colon-avenue">Measurements and limits</a></p></div>
+<figure class="block"><figcaption>Try counting one more house</figcaption>
+<p>Assume 11 properties count, including the corners. How many sit at least 15 feet back?</p>
+<div class="choices" role="group" aria-label="Number of qualifying properties"><button type="button" aria-pressed="false" data-count="8">8 of 11</button><button type="button" aria-pressed="true" data-count="9">9 of 11</button></div>
+<div class="houses" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<output aria-live="polite">81.8% qualify. The minimum is 15 feet.</output>
+<noscript>With eight qualifying properties, the share falls to 72.7% and the minimum falls to 10 feet.</noscript>
+<small>This is an illustration. Current wall measurements and the official count still need verification.</small></figure>
+</section>
+<section class="bottom"><h2>What did we prove?</h2>
+<p>We used Lean, a program that checks mathematical proofs, to test our reading of the rules. It confirms the gap between 10 and 15 feet. To decide whether the city made an error at 875 Francisco, we still need to know which neighbors and which rule the planner used.</p>
+<a class="more" href="https://github.com/MaraAlexeev/sf-zoning/tree/main/research">Explore all six cases and sources →</a>
+</section>
+</main>
+<footer class="wrap">December 7, 2026 &nbsp; · &nbsp; Independent study of the San Francisco Planning Code, edition 2026 S-97. For research only.</footer>
+<script>
+const buttons = document.querySelectorAll('[data-count]');
+function show(count) {
+  for (const button of buttons) button.setAttribute('aria-pressed', Number(button.dataset.count) === count);
+  document.querySelectorAll('.houses i').forEach((house, i) => house.classList.toggle('on', i > 0 && i <= count));
+  const min = 4 * count > 3 * 11 ? 15 : 10;
+  document.querySelector('output').textContent = (100 * count / 11).toFixed(1) + '% qualify. The minimum is ' + min + ' feet.';
+}
+for (const button of buttons) button.onclick = () => show(Number(button.dataset.count));
+show(9);
+</script>
+</body></html>
