@@ -1,0 +1,214 @@
+[
+  {
+    "id": "east",
+    "date": "2009-01-19",
+    "when": "January 19, 2009",
+    "kind": "Zoning took effect",
+    "label": "Eastern Neighborhoods",
+    "title": "Could the east side add homes and keep industrial jobs?",
+    "before": "In August 2008, city planner Ken Rich anticipated roughly 7,500 additional homes under new zoning. Neighborhood advocates wanted land for light industry and homes that local workers could afford. Mission activist Debra Walker told the Chronicle, “It’s a good compromise, if everyone does what they say they will do.”",
+    "after": "For 2011–2015, the city recorded 1,310 homes from new development in the four original plan areas. It classified 284 as affordable. Those totals come from adding the Mission, Central Waterfront, East SoMa and Showplace Square/Potrero Hill rows in Table 3.",
+    "note": "That five-year slice cannot settle the longer forecast. It leaves out the later Western SoMa plan. The housing totals also leave the jobs question open.",
+    "sources": [
+      [
+        "2008 debate",
+        "https://www.sfgate.com/bayarea/article/S-F-s-long-awaited-4-neighborhood-plan-on-tap-3274376.php"
+      ],
+      [
+        "Effective date",
+        "https://sfplanning.s3.amazonaws.com/default/files/meetingarchive/planning_dept/commissions.sfplanning.org/cpcpackets/2011.0559TZ.pdf#page=4"
+      ],
+      [
+        "City monitoring report, Table 3",
+        "https://sfplanning.org/sites/default/files/documents/reports/2016_ENMR_Report.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": "inlaws",
+    "date": "2016-09-03",
+    "when": "September 3, 2016",
+    "kind": "Ordinance 162-16 took effect",
+    "label": "In-law apartments",
+    "title": "Could existing buildings hold more homes?",
+    "before": "In July 2016, Supervisors Aaron Peskin, Mark Farrell and Scott Wiener negotiated how many in-law apartments owners could add and when rent control would apply. Their compromise opened a citywide path with different limits for small and large buildings.",
+    "after": "SF Planning counted 1,354 accessory apartments completed or legalized from 2021 through 2025. The annual count went from 330 in 2021 to 223 in 2025.",
+    "note": "Some of those homes already existed. Later state and city rules also changed who could add one. The count alone cannot tell us how many the 2016 law created or what tenants paid.",
+    "sources": [
+      [
+        "July 2016 debate",
+        "https://www.sfchronicle.com/bayarea/article/Supervisors-compromise-on-building-new-in-law-8385365.php"
+      ],
+      [
+        "City summary of Ordinance 162-16",
+        "https://sfplanning.org/sites/default/files/documents/legis/code-summaries/160657.pdf"
+      ],
+      [
+        "Housing Inventory, Table 9",
+        "https://sfplanning.org/sites/default/files/resources/2026-04/2025_Housing_Inventory.pdf#page=30"
+      ]
+    ]
+  },
+  {
+    "id": "shortstay",
+    "date": "2018-01-16",
+    "when": "January 16, 2018",
+    "kind": "Enforcement deadline",
+    "label": "Short-term rentals",
+    "title": "Would registration take listings off Airbnb?",
+    "before": "Announcing a 2017 settlement, City Attorney Dennis Herrera said the city would have the tools for “quick and effective enforcement” on Airbnb and HomeAway. The platforms would have to remove hosts who failed to register.",
+    "after": "Economists Andrew Bibler, Keith Teltser and Mark Tremblay compared San Francisco with surrounding cities. They estimated that enforcement reduced Airbnb availability by 20–27% and nights booked by 22–31%. Booking prices rose about 3.3% in relative terms.",
+    "note": "This study has a comparison group. Its estimates depend on how well the other cities represent what would have happened here. A lost vacation listing need not become a long-term rental. The chart tracks residents’ monthly rent.",
+    "sources": [
+      [
+        "2017 settlement announcement",
+        "https://www.kqed.org/news/11435714/san-francisco-and-airbnb-reach-agreement-to-settle-lawsuit"
+      ],
+      [
+        "Enforcement deadline",
+        "https://abc7news.com/post/new-rules-to-take-effect-for-platforms-like-airbnb-in-sf/2949220/"
+      ],
+      [
+        "Read the comparative study",
+        "https://kteltser.github.io/website/REE2025.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "childcare",
+    "date": "2019-02-25",
+    "when": "February 25, 2019",
+    "kind": "Ordinance 7-19 took effect",
+    "label": "Child care in storefronts",
+    "title": "What if a second bedroom won’t fit?",
+    "before": "In November 2018, planning staff described Supervisor Norman Yee’s proposal. A child-care apartment in a converted storefront “could be one-bedroom” if two legal bedrooms could not fit.",
+    "after": "The ordinance tells applicants to meet every listed condition. One requires at least two bedrooms. The next requires one in precisely that tight space. No bedroom count satisfies both sentences literally.",
+    "note": "Here we can check the wording against the proposal. The memo supports reading the one-bedroom rule as an exception. We have no count of projects affected.",
+    "sources": [
+      [
+        "Staff memo, page 3",
+        "https://commissions.sfplanning.org/cpcpackets/2017-012001PCA.pdf#page=3"
+      ],
+      [
+        "Enacted text, page 10",
+        "https://sfbos.org/sites/default/files/o0007-19.pdf#page=10"
+      ],
+      [
+        "Check both instructions",
+        "../findings.html#childcare"
+      ]
+    ]
+  },
+  {
+    "id": "fourplex",
+    "date": "2022-11-28",
+    "when": "November 28, 2022",
+    "kind": "Ordinance 210-22 took effect",
+    "label": "Fourplexes",
+    "title": "Would anyone actually build the fourplexes?",
+    "before": "Supervisor Rafael Mandelman wanted to let more homes share a lot in residential neighborhoods. In September 2022, housing advocates at SF YIMBY opposed the revised bills. Their letter described fourplexes as “financially infeasible under San Francisco’s current permitting process.”",
+    "after": "In April 2025, the San Francisco Chronicle reported 11 applications under the 2022 effort, one approval letter under appeal and no completed buildings. That early result fits the critics’ prediction.",
+    "note": "This early snapshot cannot identify which obstacle mattered most. The separate 2023 program and its 2024 corner rule came later. We mark November 28 from the code history. SF Planning’s summary gives November 27. Both dates produce the same annual comparison.",
+    "sources": [
+      [
+        "Mandelman’s proposal",
+        "https://www.sfchronicle.com/politics/article/San-Francisco-may-embrace-fourplexes-while-16978947.php"
+      ],
+      [
+        "SF YIMBY’s September letter",
+        "https://d38cycikt2ca4e.cloudfront.net/documents/SF_YIMBY_-_Opposition_to_the_Revised_Fourplex_Legislation.pdf"
+      ],
+      [
+        "§207(c)(8) and amendment dates",
+        "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-19952"
+      ],
+      [
+        "SF Planning summary",
+        "https://sfplanning.org/sites/default/files/documents/legis/code-summaries/2021-010762PCA-4_Unit_Density_Exception.pdf"
+      ],
+      [
+        "April 2025 follow-up",
+        "https://www.sfchronicle.com/sf/article/fourplex-legislation-housing-20257151.php"
+      ]
+    ]
+  },
+  {
+    "id": "family",
+    "date": "2023-10-16",
+    "when": "October 16, 2023",
+    "kind": "Ordinance 195-23 took effect",
+    "label": "The fourth home",
+    "title": "Where would the fourth home go?",
+    "before": "The June 2023 Planning Commission agenda described Supervisor Myrna Melgar’s proposal to allow up to four homes on a single eligible lot and relax several building rules. Staff recommended approval with changes.",
+    "after": "The new Family and Senior Housing Opportunity district came with a placement rule. For exactly four homes on one lot, the fourth had to go in the rear yard. If it failed the rear-yard requirements, the project dropped to three.",
+    "note": "This is the first half of the fourth-home puzzle. The corner ban arrived the following spring.",
+    "sources": [
+      [
+        "June agenda, item 8",
+        "https://sfplanning.org/sites/default/files/agendas/2023-05/20230601_cal%20%28ID%201371136%29.pdf#page=6"
+      ],
+      [
+        "2023 ordinance, pages 8–9",
+        "https://sfbos.org/sites/default/files/o0195-23.pdf#page=8"
+      ],
+      [
+        "Section history",
+        "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-68325"
+      ]
+    ]
+  },
+  {
+    "id": "corner",
+    "date": "2024-04-13",
+    "when": "April 13, 2024",
+    "kind": "Ordinance 41-24 took effect",
+    "label": "Corner lots",
+    "title": "Room for six. What happened to four?",
+    "before": "The notice for the February 2024 hearing described a proposal to let eligible corner lots hold up to six homes. The earlier rule already put home four in the rear yard.",
+    "after": "The amendment kept that sentence and barred new homes in the rear yard on corner lots. Read together, the two placement rules leave no place for home four in an exactly four-home project. Five avoids that particular requirement.",
+    "note": "A planner could read the corner ban as an exception. We can pinpoint when the sentences first appeared together. A citywide change in completions cannot tell us how many builders encountered them.",
+    "sources": [
+      [
+        "Public hearing notice",
+        "https://sfbos.org/sites/default/files/lut020524_230808_Notice.pdf#page=3"
+      ],
+      [
+        "2024 ordinance, page 5",
+        "https://sfbos.org/sites/default/files/o0041-24.pdf#page=5"
+      ],
+      [
+        "Try both placements",
+        "../"
+      ]
+    ]
+  },
+  {
+    "id": "rezoning",
+    "date": "2026-01-12",
+    "when": "January 12, 2026",
+    "kind": "Ordinance 245-25 took effect",
+    "label": "Family Zoning Plan",
+    "title": "More capacity near transit. Who will benefit?",
+    "before": "In November 2025, supporters of Mayor Daniel Lurie’s plan argued that more housing capacity would help the city meet state requirements and accommodate future residents. Neighborhoods United SF warned about displacement of tenants and small businesses.",
+    "after": "The new rules include minimum housing densities near transit. At 33 Marcela Avenue, applying the new minimum alongside the older four-home program gives a minimum of six and a maximum of four, unless an exception changes the result.",
+    "note": "It is too early for a full year of follow-up here. The January 2026 homelessness count came only 16 days after the change. Testing the competing predictions will take local records of applications, completions, rents and displacement.",
+    "sources": [
+      [
+        "November debate",
+        "https://www.kqed.org/news/12065204/everything-you-need-to-know-about-san-franciscos-family-zoning-plan"
+      ],
+      [
+        "City plan",
+        "https://sfplanning.org/sf-family-zoning-plan"
+      ],
+      [
+        "§207.9 and effective date",
+        "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-72145"
+      ],
+      [
+        "Try the Marcela lots",
+        "../#forest"
+      ]
+    ]
+  }
+]

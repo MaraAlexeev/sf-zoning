@@ -1,0 +1,17 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Childcare.noCount' depends on axioms: [propext, Quot.sound]
+'Childcare.ordinaryCase' depends on axioms: [propext, Quot.sound]
+'Childcare.weakerReading' depends on axioms: [propext, Quot.sound]
+'Childcare.exceptionWitness' depends on axioms: [propext]
+'Childcare.preservesOtherCases' depends on axioms: [propext]
+'Childcare.incompatibleDuties' does not depend on any axioms
+Z3 5.5.0
+PASS unsat Both literal counts, even ignoring the physical limit
+PASS sat General count alone, ignoring the physical limit
+PASS sat One-bedroom condition alone on the tight site
+PASS unsat Read one as at least one, retain physical limit and general rule
+PASS sat One bedroom as an exception
+PASS sat Two legal bedrooms when the condition does not trigger
+PASS unsat Opposite move-out duties if both apply
+PASS sat Specific protection controls after 15 years
+6 Lean proofs and 8 Z3 checks passed.

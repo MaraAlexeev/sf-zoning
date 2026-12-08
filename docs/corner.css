@@ -52,3 +52,7 @@
 .scale{display:flex;justify-content:space-between}
 @media(max-width:420px){.try{padding:18px}.try .check{font-size:15px}.counts button{font-size:14px}}
 @media print{.try{print-color-adjust:exact}.try [data-controls]{display:none}}
+.history-link{background:#e6efe9;padding:clamp(20px,3vw,34px);border-top:3px solid var(--teal)}
+.history-link h2 a{color:var(--ink);text-decoration:none}
+.history-link h2 a:hover{text-decoration:underline}
+@media(max-width:510px){.bar{font-size:13px}.bar span{gap:5px}.bar img{width:22px;height:22px}.bar nav{display:flex;gap:3px;flex-direction:column;align-items:flex-end}.bar{height:68px}}

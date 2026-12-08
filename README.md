@@ -15,6 +15,18 @@ The [2023 ordinance, pp. 8–9](https://sfbos.org/sites/default/files/o0195-23.p
 
 A reader could treat the corner rule as an implied exception. If that is the intent, the city could explicitly exempt corner lots from both the fourth-home placement requirement and its three-home fallback. This finding is limited to the stated program and project. It does not establish a citywide ban on four homes.
 
+## Housing history
+
+**[What happened after the law changed?](https://maraalexeev.github.io/sf-zoning/history/)** follows eight policy dates from the Eastern Neighborhoods plans to the Family Zoning Plan. Read the arguments people made beforehand, see what we can verify afterward and mark the date on six citywide charts. The page distinguishes evidence about a program from changes across the city.
+
+[Annual data](docs/history/housing.csv) · [Sources, methods and rebuild instructions](research/history/README.md)
+
+## The impossible second bedroom
+
+Imagine an existing storefront where a child-care provider could live and work. Only one legal bedroom fits. To qualify under the ground-floor option, the apartment must meet every listed condition. [Item (2) requires at least two bedrooms. Item (3) calls for one when two cannot fit.](https://sfbos.org/sites/default/files/o0007-19.pdf#page=10)
+
+No count meets both instructions literally. The [pre-vote staff memo](https://commissions.sfplanning.org/cpcpackets/2017-012001PCA.pdf#page=3) describes a sensible exception for conversions. [Read the evidence and a possible fix](https://maraalexeev.github.io/sf-zoning/findings.html#childcare).
+
 ## At least six homes. At most four.
 
 Imagine rebuilding the whole lot at **33 Marcela Avenue** without accessory apartments. Near Forest Hill Station, the [transit minimum](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-72145) works out to six homes. The [same program as the fourth-home example](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-68325) stops at four on a noncorner lot. Build five and you break both rules.
@@ -61,6 +73,7 @@ Lean checks the logical arguments. Z3 independently searches for solutions. The 
 | Study | Lean proofs | Python checks | Results |
 | --- | --- | --- | --- |
 | Fourth home and affordable housing | [13 proofs](research/conflicts/Conflicts.lean) | [16 Z3 checks and enumeration](research/conflicts/check.py) | [Log](research/conflicts/verification.txt) |
+| Child-care apartments | [6 proofs](research/childcare/Childcare.lean) | [8 Z3 checks](research/childcare/check.py) | [Log](research/childcare/verification.txt) |
 | Forest Hill and replacement apartments | [10 proofs](research/limits/Further.lean) | [18 Z3 checks and parcel calculations](research/limits/check.py) | [Log](research/limits/verification.txt) |
 | Earlier zoning and parcel study | [19 proofs](Zoning.lean) | [48 Z3 checks](audit.py) | [Log](verification.txt) |
 
@@ -68,16 +81,18 @@ With Elan installed, run these commands from the repository root. The pinned Lea
 
 ```sh
 lean -DwarningAsError=true research/conflicts/Conflicts.lean
+lean -DwarningAsError=true research/childcare/Childcare.lean
 lean -DwarningAsError=true research/limits/Further.lean
 lean -DwarningAsError=true Zoning.lean
 ```
 
-To reproduce all three sets of solver checks and refresh the logs, run the following commands with Python 3. The scripts also run Lean and check the proof dependencies.
+To reproduce all four sets of solver checks and refresh the logs, run the following commands with Python 3. The scripts also run Lean and check the proof dependencies.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python research/conflicts/check.py
+.venv/bin/python research/childcare/check.py
 .venv/bin/python research/limits/check.py
 .venv/bin/python audit.py
 ```

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What happened after the law changed? · SF Zoning Study</title>
+<meta name="description" content="Compare eight San Francisco housing policy dates with what people predicted and what happened to rents, housing values, occupancy, construction, housing age and homelessness.">
+<link rel="icon" href="../mark.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="history.css">
+</head><body>
+<header><div class="wrap bar"><a class="brand" href="../"><img src="../mark.svg" width="30" height="30" alt=""> SF Zoning Study</a><a href="../">← The fourth home</a></div></header>
+<main class="wrap">
+<div class="intro">
+<p class="eyebrow">Housing history &nbsp; / &nbsp; San Francisco, 2006–2026</p>
+<h1>What happened <em>after the law changed?</em></h1>
+<p class="lead">San Francisco opened more lots to fourplexes in 2022. Some housing advocates predicted hardly anyone would build them. By April 2025, reporters had counted 11 applications and no finished buildings.</p>
+<p class="guide">Pick a date to see what people said beforehand, what we can check today and how the city was changing at the time.</p>
+</div>
+<section id="choose" hidden aria-label="Choose a change">
+<div class="picker"><label for="law">Follow a policy</label><select id="law">@@OPTIONS@@</select><a href="#trends">Jump to the charts ↓</a></div>
+<nav class="timeline" aria-label="Policy dates"></nav>
+</section>
+<div id="stories" aria-live="polite">@@STORIES@@</div>
+<section id="trends">
+<p class="eyebrow">Citywide trends</p>
+<h2>What else was happening?</h2>
+<p class="explain">These totals cover the whole city. A home finished after a vote may have been planned years earlier. Interest rates, the pandemic and other laws changed too. The charts show timing. To isolate an effect, look for evidence such as the comparison with nearby cities in the short-term rental study.</p>
+<div id="explore" hidden>
+<div class="tools">
+<div><label for="chart-law">Mark a change on every chart</label><select id="chart-law">@@OPTIONS@@</select></div>
+<div><label for="money">Home values and rents</label><select id="money"><option value="real">In 2025 dollars</option><option value="nominal">In each year’s dollars</option></select></div>
+</div>
+<p class="legend"><span class="marker"></span><strong id="chosen"></strong> <a href="#choose">Read the debate ↑</a></p>
+<p class="hint">The dashed line marks the policy date. The solid line marks the year you inspect. Each comparison uses the nearest observations in years before and after the marked year. Years without a comparable figure are blank. Each chart has its own scale.</p>
+<div class="scrub"><label for="year">Inspect <output id="readout" for="year">2025</output></label><input type="range" min="2006" max="2026" value="2025" step="1" id="year"><span>Move the slider or tap a year on any chart.</span></div>
+<div id="plots"></div>
+</div>
+<noscript>The annual figures are below. Enable JavaScript to compare dates on the charts.</noscript>
+<details id="numbers"><summary>All annual figures in the dollars of each year</summary>
+<p>A dash means no comparable figure. The download includes the underlying counts, inflation adjustments, survey margins of error and net housing changes.</p>
+<div class="overflow" tabindex="0" role="region" aria-label="Annual housing data, scroll horizontally">
+<table><thead><tr><th>Year</th><th>Median home<br>value</th><th>Median rent<br>per month</th><th>Occupied<br>share</th><th>Homes<br>built</th><th>Mean age<br>in years</th><th>People counted<br>as homeless</th></tr></thead><tbody>@@TABLE@@</tbody></table></div></details>
+<p class="refs"><a href="housing.csv" download>Download the annual data (CSV)</a><a href="https://github.com/MaraAlexeev/sf-zoning/tree/main/research/history">Sources, calculations and earlier records ↗</a></p>
+</section>
+<section class="notes" id="methods"><h2>What the numbers mean</h2>
+<details><summary>Home values, rents and occupancy</summary>
+<p>The Census Bureau’s <a href="https://www.census.gov/data/developers/data-sets/acs-1year.html">American Community Survey</a> covers San Francisco County, which shares the city boundary. These are one-year estimates. Owners estimate their home’s value. The rent measure includes utilities and covers households paying cash rent, including long-standing leases. Sale prices and asking rents can differ substantially.</p>
+<p>Occupancy is occupied homes divided by all housing units. Vacant units include seasonal homes and homes unavailable for rent. Census <a href="https://www.census.gov/data/developers/data-sets/acs-1year/2020.html">did not release its standard 2020 estimates</a>. The CSV gives 90% margins of error for the published estimates. Small changes may reflect sampling error.</p>
+<p>The default adjusts prices with the national <a href="https://fred.stlouisfed.org/series/CPIAUCNS">CPI-U</a>. We average published monthly values, including the 11 available for 2025 because <a href="https://www.bls.gov/cpi/factsheets/approximating-missing-data.htm">October was missing</a>. This adjustment measures national purchasing power.</p></details>
+<details><summary>New construction and the age of homes</summary>
+<p>Table 2 of the city’s <a href="https://sfplanning.org/sites/default/files/resources/2026-04/2025_Housing_Inventory.pdf#page=25">2025 Housing Inventory</a> counts finished units in new construction. In 2025 that was 2,406. Counting alterations and subtracting demolitions gives a net gain of 2,669 homes. The download includes both measures.</p>
+<p>We estimate mean age from <a href="https://data.sf.gov/d/wv5m-vpq2">assessor records</a>. A building with ten recorded homes gets ten times the weight of a one-home building. We subtract the recorded construction year from the roll year. We use residential records with positive unit counts and construction years from 1800 through the roll year. In 2025 that covers 332,427 recorded units. Missing years, mixed-use properties and inconsistent records limit coverage. Changes in the tax roll can move the average.</p><p>In both 2022 and 2023, a single record assigns 50,000 homes to 1907. We excluded that implausible entry in each roll. The download preserves both averages in <code>age</code> and <code>age_raw</code>.</p></details>
+<details><summary>People experiencing homelessness</summary>
+<p>Each dot counts sheltered and unsheltered people on one night. We show years with a full local count and leave the intervening years blank. Counts miss people, and outreach methods and definitions have changed. San Francisco’s broader local counts in some early reports differ from the federal series used here.</p>
+<p>Early figures come from the <a href="https://homeless.sybilsolutions.ai/coc/CA-501.html">HUD series for San Francisco, CA-501</a>. See the city’s <a href="https://hsh.sfgov.org/wp-content/uploads/2020/01/ExecutiveSummary_SanFrancisco2019.pdf">2019 summary</a> and <a href="https://media.api.sf.gov/documents/San_Francisco_2026_Point-in-Time_Count_Report.pdf#page=12">2026 report</a>. In January 2026 the count included 4,573 sheltered and 3,400 unsheltered people.</p></details>
+</section>
+</main><footer class="wrap">Independent research · December 7, 2026 · Selected policy changes, including one enforcement deadline. <a href="../findings.html">Read the zoning evidence</a>.</footer>
+<script type="application/json" id="data">@@DATA@@</script><script src="history.js"></script>
+</body></html>
