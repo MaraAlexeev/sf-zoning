@@ -1,0 +1,33 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Further.countCriterion' depends on axioms: [propext, Quot.sound]
+'Further.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Further.marcela' depends on axioms: [propext, Quot.sound]
+'Further.neighbors' does not depend on any axioms
+'Further.sizeCriterion' depends on axioms: [propext, Quot.sound]
+'Further.central' depends on axioms: [propext, Quot.sound]
+'Further.centralThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Further.singleRoom' depends on axioms: [propext, Quot.sound]
+'Further.twoLarge' depends on axioms: [propext, Quot.sound]
+'Further.oneLarge' depends on axioms: [propext, Quot.sound]
+Z3 5.5.0. SAT means only these tests can be met.
+PASS unsat Central
+PASS sat Central without first rule
+PASS sat Central without second rule
+PASS unsat All SRO
+PASS sat All SRO without first rule
+PASS sat All SRO without second rule
+PASS sat Central exact boundary
+PASS unsat Central above exact boundary
+PASS unsat Two large replacements
+PASS sat Two large replacements without first rule
+PASS sat Two large replacements without second rule
+PASS sat One smaller original
+PASS unsat 33 Marcela
+PASS sat 33 Marcela without first rule
+PASS sat 33 Marcela without second rule
+PASS unsat 1 extra counted toward minimum only
+PASS sat 2 extra counted toward minimum only
+PASS unsat Any whole lot area violating the threshold formula
+13 interior lots screened. Four fail both bounds taken together.
+Only lot geometry, district and numerical tests were screened. See Report.html.
+10 Lean proofs and 18 Z3 checks passed.

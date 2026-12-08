@@ -1,0 +1,162 @@
+[
+  {
+    "blklot": "2856001",
+    "from_address_num": "1",
+    "street_name": "MARCELA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74886935620866",
+    "centroid_longitude": "-122.46075150791086",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856006",
+    "from_address_num": "130",
+    "street_name": "MAGELLAN",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74846123567678",
+    "centroid_longitude": "-122.46015993690101",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856007",
+    "from_address_num": "140",
+    "street_name": "MAGELLAN",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.7483574093487",
+    "centroid_longitude": "-122.46011600038875",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856008",
+    "from_address_num": "150",
+    "street_name": "MAGELLAN",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74823192683914",
+    "centroid_longitude": "-122.46007397847559",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856009",
+    "from_address_num": "2",
+    "street_name": "SOLA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.748008671066586",
+    "centroid_longitude": "-122.46005819206013",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856011",
+    "from_address_num": "24",
+    "street_name": "SOLA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.748073964030525",
+    "centroid_longitude": "-122.46024389240195",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856012",
+    "from_address_num": "34",
+    "street_name": "SOLA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.7481166014472",
+    "centroid_longitude": "-122.4603755085351",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856013",
+    "from_address_num": "44",
+    "street_name": "SOLA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74815010896546",
+    "centroid_longitude": "-122.46047781958428",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856014",
+    "from_address_num": "50",
+    "street_name": "SOLA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74819677390585",
+    "centroid_longitude": "-122.46060411135579",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856015",
+    "from_address_num": "33",
+    "street_name": "MARCELA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74833261729675",
+    "centroid_longitude": "-122.46045865551626",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856016",
+    "from_address_num": "25",
+    "street_name": "MARCELA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.748459080563705",
+    "centroid_longitude": "-122.46050134097217",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856017",
+    "from_address_num": "21",
+    "street_name": "MARCELA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74857554315224",
+    "centroid_longitude": "-122.4605573197611",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856019",
+    "from_address_num": "17",
+    "street_name": "MARCELA",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74870397886455",
+    "centroid_longitude": "-122.46065521562251",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856020",
+    "from_address_num": "90",
+    "street_name": "MAGELLAN",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74878886827721",
+    "centroid_longitude": "-122.46047559043953",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856021",
+    "from_address_num": "100",
+    "street_name": "MAGELLAN",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74866679603018",
+    "centroid_longitude": "-122.4603218858482",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  },
+  {
+    "blklot": "2856022",
+    "from_address_num": "120",
+    "street_name": "MAGELLAN",
+    "street_type": "AVE",
+    "zoning_code": "RH-1(D)",
+    "centroid_latitude": "37.74855833221519",
+    "centroid_longitude": "-122.46021847873884",
+    "data_as_of": "2026-10-01T03:58:00.000"
+  }
+]

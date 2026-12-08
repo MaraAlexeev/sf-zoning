@@ -15,7 +15,36 @@ The [2023 ordinance, pp. 8–9](https://sfbos.org/sites/default/files/o0195-23.p
 
 A reader could treat the corner rule as an implied exception. If that is the intent, the city could explicitly exempt corner lots from both the fourth-home placement requirement and its three-home fallback. This finding is limited to the stated program and project. It does not establish a citywide ban on four homes.
 
-## More findings
+## At least six homes. At most four.
+
+Imagine rebuilding the whole lot at **33 Marcela Avenue** without accessory apartments. Near Forest Hill Station, the [transit minimum](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-72145) works out to six homes. The [same program as the fourth-home example](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-68325) stops at four on a noncorner lot. Build five and you break both rules.
+
+| Real lot, hypothetical rebuild | Transit minimum | Program maximum |
+| --- | ---: | ---: |
+| 33 Marcela Avenue | 6 | 4 |
+| 150 Magellan Avenue | 6 | 4 |
+| 100 Magellan Avenue | 5 | 4 |
+| 24 Sola Avenue | 5 | 4 |
+| 25 Marcela Avenue, a smaller lot next door | 4 | 4 |
+
+Four of the 13 interior lots we checked have this gap. If the program also lifts the transit minimum, the conflict disappears. Accessory apartments or a different program may change the answer.
+
+[Try all five addresses](https://maraalexeev.github.io/sf-zoning/#forest) · [Read both interpretations](https://maraalexeev.github.io/sf-zoning/findings.html#forest) · [Check the block](research/limits/block2856.csv)
+
+## Too small to replace. Too big to build.
+
+Imagine a rent-controlled apartment of 4,000 square feet in a building demolished two years ago. A new mixed-income building will replace it on the same site in the Central Neighborhoods Large Residence district.
+
+- [The replacement rule](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-72953) requires one apartment with at least 90% of the old space. That means **at least 3,600 square feet**.
+- [The neighborhood rule](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-65648) caps a new apartment at **3,000 square feet**.
+
+No size meets both. Splitting the space in two still leaves the old home without a comparable replacement. The replacement rule says it applies despite other laws. Whether that displaces the cap matters for an actual application.
+
+[Try a size](https://maraalexeev.github.io/sf-zoning/#replacement) · [Check the assumptions and exceptions](https://maraalexeev.github.io/sf-zoning/findings.html#replacement) · [Reproduce the calculations](research/limits/README.md)
+
+Two variations show the same problem at different scales. In [one four-home project](https://maraalexeev.github.io/sf-zoning/findings.html#two-large), two replacements need the single exception for a large apartment. In [an all-single-room building](https://maraalexeev.github.io/sf-zoning/findings.html#studio), even a small studio needs ten more square feet than any unit can have.
+
+## Affordable housing
 
 - [One affordable apartment across two floors](https://maraalexeev.github.io/sf-zoning/findings.html#fractions). An exact split can demand half an apartment on each floor.
 - [Two apartments and 780 possible pairs](https://maraalexeev.github.io/sf-zoning/findings.html#pairs). Every pair misses at least one exact target in a constructed example, even though all targets are whole numbers.
@@ -32,21 +61,24 @@ Lean checks the logical arguments. Z3 independently searches for solutions. The 
 | Study | Lean proofs | Python checks | Results |
 | --- | --- | --- | --- |
 | Fourth home and affordable housing | [13 proofs](research/conflicts/Conflicts.lean) | [16 Z3 checks and enumeration](research/conflicts/check.py) | [Log](research/conflicts/verification.txt) |
+| Forest Hill and replacement apartments | [10 proofs](research/limits/Further.lean) | [18 Z3 checks and parcel calculations](research/limits/check.py) | [Log](research/limits/verification.txt) |
 | Earlier zoning and parcel study | [19 proofs](Zoning.lean) | [48 Z3 checks](audit.py) | [Log](verification.txt) |
 
 With Elan installed, run these commands from the repository root. The pinned Lean toolchain uses only the standard library.
 
 ```sh
 lean -DwarningAsError=true research/conflicts/Conflicts.lean
+lean -DwarningAsError=true research/limits/Further.lean
 lean -DwarningAsError=true Zoning.lean
 ```
 
-To reproduce both sets of solver checks and refresh the logs, run the following commands with Python 3. The scripts also run Lean and check the proof dependencies.
+To reproduce all three sets of solver checks and refresh the logs, run the following commands with Python 3. The scripts also run Lean and check the proof dependencies.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python research/conflicts/check.py
+.venv/bin/python research/limits/check.py
 .venv/bin/python audit.py
 ```
 
